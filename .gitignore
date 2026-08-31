@@ -10,6 +10,8 @@
 
 # testing
 /coverage
+/playwright-report/
+/test-results/
 
 # next.js
 /.next/
@@ -27,10 +29,30 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+*.log
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files (template .env.example tetap di-commit)
+.env
+.env.*
+!.env.example
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# cache
+.eslintcache
+.prettiercache
+.turbo/
+
+# deployment
+.vercel/
+.netlify/
+
+# ide
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
